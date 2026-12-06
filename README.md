@@ -186,4 +186,4 @@ Alva's Institute of Engineering and Technology, Moodbidri.
   Developed as an academic project.
 </p>
 
-Deployment Link -[ student-mark-management-system-production-804f6c29.up.railway.app](https://student-mark-management-system-production-804f6c29.up.railway.app/)
+Deployment Link -https://student-mark-management-system-1-dgyl.onrender.com
